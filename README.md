@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Mehmet Ali Doğan 👋
 
-<!--
-**mehmettalidogan/mehmettalidogan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at Fırat University building practical projects in machine learning, web, and desktop development.
 
-Here are some ideas to get you started:
+## Interests
+- Python, C#, JavaScript / TypeScript
+- Machine learning, NLP, and computer vision
+- Full-stack and desktop applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- [Turkish Review Sentiment Analysis](https://github.com/mehmettalidogan/turkish-review-sentiment-analysis) — Turkish e-commerce review classification with NLP.
+- [Sprintboard](https://github.com/mehmettalidogan/sprintboard) — Agile project management and sprint analytics.
+- [cvAnaliz](https://github.com/mehmettalidogan/cvAnaliz) — CV analysis with FastAPI, React, and Electron.
+- [CrossFake](https://github.com/mehmettalidogan/CrossFake) — Cross-dataset deepfake detection for images and videos.
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/mehmet-ali-do%C4%9Fan-4446aa323/) · [GitHub](https://github.com/mehmettalidogan)
